@@ -131,7 +131,7 @@ mordor \
   |
   +-- apps                                  Home directory for all applications
   |     |
-  |     <application name>                  Home directory for an application
+  |     +-- <application name>              Home directory for an application
   |         |
   |         +-- <version 1>                 Directory for version 1 of application
   |         |

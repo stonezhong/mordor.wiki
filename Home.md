@@ -101,3 +101,25 @@ You can look at the [Sample](https://github.com/stonezhong/mordor/tree/master/sa
 * You need to have a manifest.json file, you normally want to bump the version if you make changes to your application.
 * You need to have a requirements.txt in your application root which tells list of packages you need to install
 * Optional, if you want to support running remote command, you need to have a `dispatch.py`. When you run `mordor -a run ...`, this python code will be invoked to handle the command
+
+# Command line options
+```
+mordor \
+  -c <mordor_config_base> \
+  -a <action> \
+  -o <target_name> \
+  -p <app_name> \
+  -s <stage> \
+  -cmd <your command here> \
+  -co <your command arguments here>
+
+# -c, if missing , mordor looks for config in ~/.mordor
+# -a, action, could be `init-host`, `stage` or `run`
+# -o, specify the the target machine.
+#     for init-host, you must specify this
+#     for stage or run, if missing, then the scope is all the target for the stage
+# -p, the application name
+# -s, the stage name, if missing, the stage name is empty string
+# -cmd, the command you want to run when your action is "run"
+# -co, the command arguments when your action is "run"
+```

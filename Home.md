@@ -83,7 +83,7 @@ mordor -c /home/stonezhong/testmordor/.mordor -a stage -p sample -s beta
 ```
 </details>
 
-## run a command on target
+## Run a command on target
 <details>
 <summary>Run a command on target</summary>
 
@@ -93,3 +93,7 @@ mordor -c /home/stonezhong/testmordor/.mordor -a stage -p sample -s beta
 mordor -c /home/stonezhong/testmordor/.mordor -a run -p sample -s beta -cmd foo -co "xyz abc"
 ```
 </details>
+
+# Application Structure
+
+You can look at the [Sample](#https://github.com/stonezhong/mordor/tree/master/sample)

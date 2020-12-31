@@ -33,4 +33,19 @@ Here is an example:
 }
 ```
 
+* In `host` section, you need to list all your target machine which you want to deploy to.
+    * You need to make sure you can ssh to each machine without entering password, you can config you `~/.ssh/config` if needed
+    * If your target machine support python3, you need to specify python3 location
+    * `env_home` is the root path for mordor, normally you want to point it to a large disk, for example `/mnt/mordor`
+* In `applications` section, you list all the applications you want to deploy
+    * `name` is the name of the application, if missing, then the key name becomes the application name
+    * `stage` is the name of the stage, usually it is something like `beta`, `prod`, etc, but it can be anything
+        * The same application can have as many stages as it can, but each target can only deploy one stage. For example, you cannot deploy both beta and prod stage of the same app to the same target
+    * `deploy_to` is a list of the target's name
+    * `use_python3`: set to true if your app need python3
+    * the `config` section list all the config file you need to deploy to the target
+    * mordor lookup the config in `~/.mordor/configs/<app_name>/<stage>/<name>`, then fallbacks to `~/.mordor/configs/<app_name>/<name>`
+    * `stage`: the stage of this deployment, if missing, then stage is ""
+
+    
 

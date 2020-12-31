@@ -43,10 +43,10 @@ Here is an example:
 ```
 
 * In `hosts` section, you need to list all your target machine which you want to deploy to.
-    * You need to make sure you can ssh to each machine without entering password, you can config you `~/.ssh/config` if needed
+    * You need to make sure you can ssh to each machine without entering password, you can config your `~/.ssh/config` if needed
     * If your target machine support python3, you need to specify python3 location
     * `env_home` is the root path for mordor, normally you want to point it to a large disk, for example `/mnt/mordor`
-    * `ssh_host` is the name of the host when you do ssh, normally it should match what you have in you `~/.ssh/config` file
+    * `ssh_host` is the name of the host when you do ssh, normally it should match what you have in your `~/.ssh/config` file
 * In `deployments` section, you list all the deployments you want to deploy
     * `name` is the name of the application, if missing, then the deployment name becomes the application name
     * `stage` is the name of the stage, usually it is something like `beta`, `prod`, etc, but it can be anything

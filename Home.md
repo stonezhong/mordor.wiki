@@ -71,3 +71,14 @@ mordor -c /home/stonezhong/testmordor/.mordor -a init-host -o mordortest
 mordor -c /home/stonezhong/testmordor/.mordor -a stage -p sample -s beta
 ```
 </details>
+
+## run a command on target
+<details>
+<summary>Run a command on target</summary>
+
+```bash
+# run command
+# application is "sample", stage is "beta", command is "foo" with option "xyz abc"
+mordor -c /home/stonezhong/testmordor/.mordor -a run -p sample -s beta -cmd foo -co "xyz abc"
+```
+</details>

@@ -49,6 +49,7 @@ Here is an example:
 
     
 # Sample commands
+## Init target host
 <details>
 <summary>Initialize target host</summary>
 
@@ -58,3 +59,15 @@ mordor -c /home/stonezhong/testmordor/.mordor -a init-host -o mordortest
 ```
 </details>
 
+## Stage application to target
+<details>
+<summary>Stage application to target</summary>
+
+```bash
+# stage application sample to beta stage
+# the application will be copied to the target machine
+# configuration will be copied to the target machine
+# python virtual environment will be created on target machine
+mordor -c /home/stonezhong/testmordor/.mordor -a stage -p sample -s beta
+```
+</details>

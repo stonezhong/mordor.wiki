@@ -58,7 +58,7 @@ Here is an example:
         * <base_config_dir> is `~/.mordor` by default, or you can use `-c` option to change it.
     * `stage`: the stage of this deployment, if missing, then stage is ""
 
-    
+
 # Sample commands
 ## Init target host
 <details>
@@ -66,7 +66,7 @@ Here is an example:
 
 ```bash
 # initialize mordor on target host mordortest, using config file from /home/stonezhong/testmordor/.mordor
-mordor -c /home/stonezhong/testmordor/.mordor -a init-host -o mordortest 
+mordor -c /home/stonezhong/testmordor/.mordor -a init-host -o mordortest
 ```
 </details>
 

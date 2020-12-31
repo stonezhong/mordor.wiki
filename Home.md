@@ -48,4 +48,13 @@ Here is an example:
     * `stage`: the stage of this deployment, if missing, then stage is ""
 
     
+# Sample commands
+<details>
+<summary>Initialize target host</summary>
+
+```bash
+# initialize mordor on target host mordortest, using config file from /home/stonezhong/testmordor/.mordor
+mordor -c /home/stonezhong/testmordor/.mordor -a init-host -o mordortest 
+```
+</details>
 
